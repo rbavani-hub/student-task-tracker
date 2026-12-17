@@ -587,3 +587,48 @@ input::placeholder {
 .footer p {
   color: #4b5563;
 }
+/* Accessibility: improve text contrast */
+
+body {
+  color: #1f2937;
+}
+
+.subtitle,
+.login-subtitle,
+.stat-label,
+.filter-group label,
+.demo-login-info,
+.footer {
+  color: #4b5563;
+}
+
+.form-row label {
+  color: #1f2937;
+}
+
+input,
+select {
+  color: #1f2937;
+  background-color: #ffffff;
+}
+
+input::placeholder {
+  color: #6b7280;
+  opacity: 1;
+}
+
+.task-table {
+  color: #1f2937;
+}
+
+.task-table th {
+  color: #111827;
+}
+
+.demo-login-info span {
+  color: #4b5563;
+}
+
+.footer p {
+  color: #4b5563;
+}
