@@ -521,3 +521,69 @@ select:focus-visible {
     min-height: 44px;
   }
 }
+/* ================================
+   Accessibility - Color Contrast
+   ================================ */
+
+/* Main text */
+body {
+  color: #1f2937;
+}
+
+/* Secondary text */
+.subtitle,
+.login-subtitle,
+.stat-label,
+.filter-group label,
+.demo-login-info,
+.footer {
+  color: #4b5563;
+}
+
+/* Form labels */
+.form-row label {
+  color: #1f2937;
+}
+
+/* Inputs */
+input,
+select {
+  color: #1f2937;
+  background-color: #ffffff;
+}
+
+/* Placeholder text */
+input::placeholder {
+  color: #6b7280;
+  opacity: 1;
+}
+
+/* Table text */
+.task-table {
+  color: #1f2937;
+}
+
+/* Table headers */
+.task-table th {
+  color: #111827;
+}
+
+/* Buttons */
+.btn-primary {
+  color: #ffffff;
+}
+
+/* Logout button */
+.btn-logout {
+  color: #ffffff;
+}
+
+/* Login demo information */
+.demo-login-info span {
+  color: #4b5563;
+}
+
+/* Footer */
+.footer p {
+  color: #4b5563;
+}
